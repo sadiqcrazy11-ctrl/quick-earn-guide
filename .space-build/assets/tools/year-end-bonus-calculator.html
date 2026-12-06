@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google Analytics 4 loads only after the visitor accepts cookies in the consent banner at the end of this page. Declining keeps GA4 off. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.__qegLoadGA = function(){
+    if(window.__qegGALoaded){ return; }
+    window.__qegGALoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-7E73X6E2CR';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-7E73X6E2CR');
+    gtag('config', 'G-H7T7NGYLLY');
+  };
+  try{ if(localStorage.getItem('qeg-consent') === 'accepted'){ window.__qegLoadGA(); } }catch(e){}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9026411505774637" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="max-image-preview:large">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Free year-end bonus calculator: gross bonus to take-home after 22% federal supplemental withholding, Social Security and Medicare.">
+<title>Year-End Bonus Calculator (2026) | Quick Earn Guide</title>
+<link rel="canonical" href="https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/tools/year-end-bonus-calculator.html">
+<meta property="og:title" content="Year-End Bonus Calculator (2026) | Quick Earn Guide">
+<meta property="og:description" content="Free year-end bonus calculator: gross bonus to take-home after 22% federal supplemental withholding, Social Security and Medicare.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/tools/year-end-bonus-calculator.html">
+<meta name="twitter:title" content="Year-End Bonus Calculator (2026) | Quick Earn Guide">
+<meta name="twitter:description" content="Free year-end bonus calculator: gross bonus to take-home after 22% federal supplemental withholding, Social Security and Medicare.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/og-image.png">
+<link rel="icon" href="../../favicon.ico">
+
+<style>
+:root{
+  --bg:#ffffff; --bg-soft:#f7f8f7; --card:#ffffff; --text:#1a1d1a; --muted:#5a625c;
+  --line:#e3e7e3; --accent:#177245; --accent-dark:#0f5a35; --accent-soft:#eef6f1;
+  --warn-bg:#fdf6e3; --warn-line:#e5d48a; --warn-text:#5c4a08;
+  --max:880px;
+}
+html.dark{
+  --bg:#141714; --bg-soft:#1b1e1b; --card:#1b1e1b; --text:#e8eae8; --muted:#a7aea8;
+  --line:#2e332e; --accent:#4cc084; --accent-dark:#4cc084; --accent-soft:#1d2b22;
+  --warn-bg:#2b2716; --warn-line:#6b5d24; --warn-text:#e8d48a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.header-in{max-width:var(--max);margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{font-weight:700;font-size:19px;color:var(--text);letter-spacing:-.01em}
+.logo span{color:var(--accent)}
+nav.main{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14.5px}
+nav.main a{color:var(--muted);font-weight:500}
+nav.main a:hover{color:var(--accent);text-decoration:none}
+.theme-btn{background:none;border:1px solid var(--line);color:var(--text);border-radius:6px;padding:6px 11px;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.theme-btn:hover{border-color:var(--accent)}
+
+/* Hero */
+.hero{padding:52px 0 8px}
+.hero h1{font-size:clamp(30px,5.5vw,44px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;font-weight:800}
+.hero p.lead{font-size:19px;color:var(--muted);margin:0 0 20px;max-width:640px}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:11px 20px;border-radius:7px;font-weight:600;font-size:15.5px}
+.btn:hover{background:var(--accent-dark);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.btn.ghost:hover{background:var(--accent-soft)}
+
+.notice{border:1px solid var(--warn-line);background:var(--warn-bg);color:var(--warn-text);border-radius:8px;padding:13px 16px;font-size:14.5px;margin:22px 0}
+.notice strong{font-weight:700}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 4px}
+.stat{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:var(--card)}
+.stat b{display:block;font-size:20px;letter-spacing:-.01em}
+.stat span{font-size:13.5px;color:var(--muted)}
+
+/* Sections */
+section.block{padding:44px 0 6px;border-top:1px solid var(--line);margin-top:38px}
+section.block:first-of-type{border-top:none}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+h2{font-size:clamp(24px,4vw,31px);letter-spacing:-.015em;line-height:1.25;margin:0 0 12px}
+h3{font-size:19px;margin:26px 0 8px;letter-spacing:-.01em}
+p{margin:0 0 14px}
+.muted{color:var(--muted)}
+.small{font-size:14.5px}
+ol.steps,ul.plain{margin:6px 0 16px;padding-left:22px}
+ol.steps li,ul.plain li{margin-bottom:9px}
+.callout{background:var(--accent-soft);border-radius:8px;padding:15px 17px;margin:18px 0;font-size:15.5px}
+.callout p:last-child{margin-bottom:0}
+
+/* Tables */
+.table-scroll{overflow-x:auto;margin:16px 0 20px;border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--bg-soft);font-weight:600;font-size:13.5px}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;white-space:nowrap}
+
+/* Hustle list */
+.hustles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.hustle{border:1px solid var(--line);border-radius:8px;padding:15px 16px;background:var(--card)}
+.hustle h4{margin:0 0 5px;font-size:16.5px}
+.hustle p{font-size:14.5px;color:var(--muted);margin:0 0 8px}
+.hustle .meta{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:20px;padding:2px 10px;color:var(--text)}
+.tag.earn{border-color:var(--accent);color:var(--accent)}
+
+/* Compare strip */
+.compare{border:1px solid var(--line);border-radius:8px;padding:18px;margin:20px 0;background:var(--bg-soft)}
+.compare h3{margin-top:0}
+
+/* Hero live preview */
+.preview{border:1px solid var(--accent);border-radius:8px;background:var(--accent-soft);padding:20px;margin:24px 0 6px}
+.preview h3{margin:0 0 14px;font-size:19px}
+.preview-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.preview-field label{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;font-weight:600;margin-bottom:6px}
+.preview-field label b{color:var(--accent);white-space:nowrap}
+.preview input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer;margin:0}
+.preview-out{font-size:18px;margin:16px 0 8px}
+.preview-out b{font-size:clamp(32px,6vw,42px);color:var(--accent);letter-spacing:-.02em;vertical-align:-6px;margin:0 2px}
+.preview-note{font-size:15px;margin:0}
+.preview .calc-disclaimer{margin-top:12px}
+
+/* Goal picker + tools directory */
+.goal-list{list-style:none;margin:14px 0 6px;padding:0}
+.goal-list li{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap;padding:11px 0;border-bottom:1px solid var(--line)}
+.goal-list li:first-child{border-top:1px solid var(--line)}
+.goal-list span{font-weight:600}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.tool-card{border:1px solid var(--line);border-radius:8px;padding:16px;background:var(--card)}
+.tool-card svg{width:26px;height:26px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tool-card h4{margin:8px 0 4px;font-size:16.5px}
+.tool-card p{font-size:14.5px;color:var(--muted);margin:0 0 10px}
+.deeper{font-size:15.5px;margin:16px 0 0}
+
+/* Calculators */
+.calc{border:1px solid var(--line);border-radius:8px;padding:18px;margin:18px 0;background:var(--card)}
+.calc-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc-field label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+.calc-field input{width:100%;padding:10px 12px;font-size:16px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:6px;font-family:inherit}
+.calc-field input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.calc-field input[type=range]{width:100%;margin:9px 0 0;padding:0;border:none;background:none;accent-color:var(--accent);cursor:pointer}
+.calc-error{display:none;color:#b3261e;font-size:14.5px;margin:12px 0 0}
+html.dark .calc-error{color:#f28b82}
+.calc-results{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.calc-results .row{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.calc-results .row:last-of-type{border-bottom:none}
+.calc-results .row span{color:var(--muted)}
+.calc-results .row b{white-space:nowrap}
+.calc-results .row.headline b{color:var(--accent);font-size:19px}
+.calc-disclaimer{font-size:13.5px;color:var(--muted);margin:14px 0 0}
+
+/* Micro-action steps box */
+.next-steps{background:var(--accent-soft);border-radius:8px;padding:12px 16px;margin-top:16px}
+.next-steps h4{margin:0 0 4px;font-size:15.5px;color:var(--accent-dark)}
+.next-steps p{font-size:14.5px;margin:0 0 6px}
+.next-steps ol{margin:0;padding-left:20px;font-size:14.5px}
+.next-steps li{margin-bottom:3px}
+.next-steps li:last-child{margin-bottom:0}
+
+/* Legal */
+.legal h2{font-size:24px}
+.legal p,.legal li{font-size:15.5px}
+
+/* Footer */
+footer.site{border-top:1px solid var(--line);margin-top:56px;padding:30px 0 44px;background:var(--bg-soft)}
+footer.site .cols{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between}
+footer.site h5{margin:0 0 10px;font-size:14px}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:14.5px}
+footer.site li{margin-bottom:7px}
+footer.site a{color:var(--muted)}
+footer.site a:hover{color:var(--accent)}
+.foot-note{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  table{min-width:0;font-size:14.5px}
+  table,thead,tbody,tr{display:block;width:100%}
+  thead{display:none}
+  tr{border-bottom:1px solid var(--line);padding:8px 0}
+  tr:last-child{border-bottom:none}
+  td{display:block;border-bottom:none;padding:5px 14px}
+  td.num,th.num{text-align:left}
+  td:first-child{font-weight:600}
+  .stats{grid-template-columns:1fr}
+  .hustles{grid-template-columns:1fr}
+  .calc-fields{grid-template-columns:1fr}
+  .tools{grid-template-columns:1fr}
+  .preview-fields{grid-template-columns:1fr}
+  nav.main{display:none}
+  nav.main.open{display:flex;width:100%;padding:6px 0 4px;flex-direction:column;gap:10px}
+  .header-in{flex-wrap:wrap}
+  .menu-btn{display:inline-block!important}
+  .hero{padding-top:36px}
+  body{font-size:16.5px}
+}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:6px;padding:6px 12px;font-size:14px;cursor:pointer}
+
+/* Viral script — compact collapsible card */
+.script-card{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:22px 0 6px;overflow:hidden}
+.script-card summary{padding:16px 18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.script-card summary::-webkit-details-marker{display:none}
+.script-card summary:hover{background:var(--bg-soft)}
+.script-card summary h2{font-size:20px;margin:0}
+.script-card summary .chev{color:var(--accent);font-weight:700;flex:none}
+.script-card[open ] summary{border-bottom:1px solid var(--line)}
+.script-body{padding:14px 18px 16px;font-size:15px}
+.script-body h3{font-size:15.5px;margin:14px 0 4px}
+.script-body h3:first-child{margin-top:0}
+.script-body p{margin:0 0 8px}
+.script-body ul{margin:0 0 8px;padding-left:20px}
+.script-body li{margin-bottom:4px}
+
+/* Guide cards — compact Finovly-style cards; full text lives in the collapsible body */
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:38px}
+section.block.gcard{padding:0;border:1px solid var(--line);border-radius:10px;background:var(--card);overflow:hidden}
+.guide-grid section.block.gcard{margin-top:0}
+.gcard.open{grid-column:1/-1}
+.gcard-head{padding:18px 20px 16px;cursor:pointer}
+.gcard-head:hover{background:var(--bg-soft)}
+.gcard-head .kicker{margin:0 0 5px}
+.gcard-head h2{font-size:21px;line-height:1.3;margin:0 0 8px}
+.gcard-excerpt{color:var(--muted);font-size:15px;line-height:1.55;margin:0 0 12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.read-btn{background:none;border:none;padding:0;font:inherit;font-size:15.5px;font-weight:700;color:var(--accent);cursor:pointer}
+.read-btn:hover{text-decoration:underline}
+.gcard-body{border-top:1px solid var(--line);padding:18px 20px 14px}
+.gcard-body[hidden]{display:none}
+@media (max-width:700px){.guide-grid{grid-template-columns:1fr}}
+
+/* Expansion pack: language toggle, share, cases, checklist */
+
+
+.head-btns{display:flex;gap:8px;align-items:center}
+.es-only{display:none}
+html[lang="es"] .es-only{display:block;background:var(--accent-soft);border-radius:8px;padding:10px 14px;font-size:14.5px;margin:0 0 14px}
+.share-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.share-row .share-label{font-size:13.5px;font-weight:700;color:var(--muted)}
+.share-row a,.share-row button{font-size:13px;font-weight:600;border:1px solid var(--line);border-radius:20px;padding:3px 11px;color:var(--text);background:none;cursor:pointer;font-family:inherit}
+.share-row a:hover,.share-row button:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.calc-field select{width:100%;padding:10px 12px;font-size:16px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:6px;font-family:inherit}
+.calc-field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button{flex:1;min-width:130px;padding:10px 12px;font-size:15px;font-weight:600;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:6px;cursor:pointer;font-family:inherit}
+.seg button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.big-warn{border:1px solid var(--warn-line);background:var(--warn-bg);color:var(--warn-text);border-radius:8px;padding:12px 15px;font-size:14.5px;margin-top:14px}
+.prompt{background:var(--bg-soft);border:1px solid var(--line);border-radius:8px;padding:11px 14px;font-size:14.5px;margin:0 0 10px}
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.case{border:1px solid var(--line);border-radius:8px;padding:15px 16px;background:var(--card)}
+.case h4{margin:0 0 5px;font-size:16.5px}
+.case p{font-size:14.5px;margin:0 0 8px}
+.case .lesson{font-size:14.5px;color:var(--muted);margin:0 0 8px}
+.case .src{font-size:13.5px;margin:0}
+.check-list{list-style:none;margin:14px 0;padding:0}
+.check-list li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.check-list li:last-child{border-bottom:none}
+.check-list input{width:19px;height:19px;margin-top:3px;accent-color:var(--accent);flex:none;cursor:pointer}
+.email-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+.email-row input{flex:1;min-width:220px;padding:11px 12px;font-size:16px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:6px;font-family:inherit}
+.email-row input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+#print-area{display:none}
+@media (max-width:640px){.case-grid{grid-template-columns:1fr}}
+@media print{
+  body *{visibility:hidden}
+  #print-area,#print-area *{visibility:visible}
+  #print-area{display:block!important;position:absolute;top:0;left:0;right:0;padding:10px;color:#000}
+}
+
+/* Tool pages */
+.crumbs{font-size:14px;color:var(--muted);padding:20px 0 0;margin:0}
+.crumbs a{color:var(--muted);font-weight:500}
+.crumbs a:hover{color:var(--accent)}
+.crumbs .sep{margin:0 7px}
+.tool-hero{padding:22px 0 2px}
+.tool-hero h1{font-size:clamp(29px,5.2vw,42px);line-height:1.16;letter-spacing:-.02em;margin:0 0 12px;font-weight:800}
+.tool-hero p.lead{font-size:18.5px;color:var(--muted);margin:0;max-width:660px}
+.faq-item{border-top:1px solid var(--line);padding:15px 0 3px}
+.faq-item h3{margin:0 0 6px;font-size:17.5px}
+.faq-item p{margin:0 0 12px}
+.current-tag{font-size:12.5px;font-weight:700;color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:1px 9px;margin-left:8px;vertical-align:2px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","datePublished":"2026-11-12","dateModified":"2026-11-12","mainEntity":[{"@type":"Question","name":"Why is my bonus taxed at 22% instead of my normal rate?","acceptedAnswer":{"@type":"Answer","text":"The IRS treats bonuses as supplemental wages. Under Publication 15, Section 7, employers may withhold a flat 22% federal tax on supplemental wages up to $1 million per year, instead of using your W-4 tables. It is a withholding shortcut, not a special bonus tax."}},{"@type":"Question","name":"Is the 22% withholding my final tax on the bonus?","acceptedAnswer":{"@type":"Answer","text":"No. Withholding is a prepayment. Your actual tax on the bonus depends on your total income for the year and your marginal bracket when you file. If your bracket is higher than 22%, you may owe more; if lower, you may get some back as a refund."}},{"@type":"Question","name":"Does Social Security tax apply to bonuses?","acceptedAnswer":{"@type":"Answer","text":"Yes, at 6.2%, but only on wages up to the annual wage base \u2014 $184,500 in 2026. If your year-to-date wages already passed the wage base, no Social Security is withheld from the bonus at all. Medicare at 1.45% applies to the whole bonus regardless."}},{"@type":"Question","name":"What happens if my bonus pushes supplemental wages over $1 million?","acceptedAnswer":{"@type":"Answer","text":"The portion above $1 million in supplemental wages from one employer in the calendar year is withheld at a mandatory 37%. The first $1 million stays at 22%. The threshold is cumulative for the year, not per bonus."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/index.html"},{"@type":"ListItem","position":2,"name":"Free Tools","item":"https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/tools/index.html"},{"@type":"ListItem","position":3,"name":"Year-End Bonus Calculator"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Year-End Bonus Calculator", "description": "Free year-end bonus calculator: gross bonus to take-home after 22% federal supplemental withholding, Social Security and Medicare.", "url": "https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/tools/year-end-bonus-calculator.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<header class="site">
+  <div class="header-in">
+    <a class="logo" href="../../index.html">Quick Earn <span>Guide</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">Menu</button>
+    <nav class="main" id="mainNav">
+      <a href="index.html">Free Tools</a>
+      <a href="../../index.html#all-calculators">Calculators</a>
+      <a href="../guides/chatgpt.html">AI Hustles</a>
+      <a href="../../about.html">About</a>
+    </nav>
+    <div class="head-btns">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">🌙 Dark</button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="top">
+  <p class="crumbs"><a href="../../index.html">Home</a><span class="sep">›</span><a href="index.html">Free Tools</a><span class="sep">›</span><span>Year-End Bonus Calculator</span></p>
+
+  <div class="tool-hero">
+    <h1>Year-End Bonus Calculator</h1>
+    <p class="lead">This year-end bonus calculator turns a gross bonus into the take-home amount that actually lands in your account. It applies the federal 22% supplemental withholding rate, Social Security up to the wage base, Medicare, and any state withholding you enter.</p>
+  </div>
+
+  <section class="block" style="border-top:none;margin-top:10px;padding-top:6px">
+<div class="calc">
+      <div class="calc-fields">
+        <div class="calc-field">
+          <label for="yb-bonus">💰 Gross bonus ($)</label>
+          <input type="number" id="yb-bonus" min="0" step="any" inputmode="decimal" value="5000">
+        </div>
+        <div class="calc-field">
+          <label for="yb-ytd">📅 Year-to-date wages before this bonus ($)</label>
+          <input type="number" id="yb-ytd" min="0" step="any" inputmode="decimal" value="60000">
+        </div>
+        <div class="calc-field">
+          <label for="yb-supp">🎁 Year-to-date supplemental wages before this bonus ($)</label>
+          <input type="number" id="yb-supp" min="0" step="any" inputmode="decimal" value="0">
+        </div>
+        <div class="calc-field">
+          <label for="yb-state">🏛️ State withholding (%) — optional, 0 if none</label>
+          <input type="number" id="yb-state" min="0" max="20" step="any" inputmode="decimal" value="0">
+        </div>
+        <div class="calc-field">
+          <label for="yb-fed">🏦 Federal supplemental rate (%) — editable</label>
+          <input type="number" id="yb-fed" min="0" max="50" step="any" inputmode="decimal" value="22">
+        </div>
+        <div class="calc-field">
+          <label for="yb-fed37">🏦 Rate over $1M supplemental (%) — editable</label>
+          <input type="number" id="yb-fed37" min="0" max="50" step="any" inputmode="decimal" value="37">
+        </div>
+        <div class="calc-field">
+          <label for="yb-ss">🛡️ Social Security rate (%) — editable</label>
+          <input type="number" id="yb-ss" min="0" max="20" step="any" inputmode="decimal" value="6.2">
+        </div>
+        <div class="calc-field">
+          <label for="yb-base">🛡️ Social Security wage base ($) — editable</label>
+          <input type="number" id="yb-base" min="0" step="any" inputmode="decimal" value="184500">
+        </div>
+        <div class="calc-field">
+          <label for="yb-med">⚕️ Medicare rate (%) — editable</label>
+          <input type="number" id="yb-med" min="0" max="20" step="any" inputmode="decimal" value="1.45">
+        </div>
+        <div class="calc-field">
+          <label for="yb-addmed">⚕️ Additional Medicare rate (%) — editable</label>
+          <input type="number" id="yb-addmed" min="0" max="20" step="any" inputmode="decimal" value="0.9">
+        </div>
+        <div class="calc-field">
+          <label for="yb-thresh">⚕️ Additional Medicare threshold ($) — $250,000 if married filing jointly</label>
+          <input type="number" id="yb-thresh" min="0" step="any" inputmode="decimal" value="200000">
+        </div>
+        <div class="calc-field"></div>
+      </div>
+      <p class="calc-error" id="yb-error">Please enter valid numbers: all amounts $0 or more, and percents within their ranges.</p>
+      <div class="calc-results" id="yb-results" aria-live="polite">
+        <div class="row headline"><span>Take-home bonus</span><b id="yb-out-take">—</b></div>
+        <div class="row"><span>Federal withholding (supplemental rate)</span><b id="yb-out-fed">—</b></div>
+        <div class="row"><span>Social Security</span><b id="yb-out-ss">—</b></div>
+        <div class="row"><span>Medicare</span><b id="yb-out-med">—</b></div>
+        <div class="row"><span>Additional Medicare</span><b id="yb-out-addmed">—</b></div>
+        <div class="row"><span>State withholding</span><b id="yb-out-state">—</b></div>
+        <div class="row"><span>Total withheld</span><b id="yb-out-total">—</b></div>
+        <div class="row"><span>Effective withholding rate</span><b id="yb-out-eff">—</b></div>
+      </div>
+      <p class="calc-disclaimer"><strong>Rates checked Nov 2026</strong> against IRS Publication 15 (2026), Section 7: supplemental wages are withheld at a flat 22% on the first $1 million of supplemental wages per employer per year, and 37% on the portion above $1 million. Social Security is 6.2% up to the 2026 wage base of $184,500; Medicare is 1.45% on all wages plus 0.9% Additional Medicare on wages over $200,000 ($250,000 married filing jointly). Your employer may instead use the aggregate method, which can withhold a different amount. Withholding is not your final tax — the actual tax depends on your full-year income and return. Estimates only — educational, not financial advice.</p>
+      <div class="next-steps">
+        <h4>Your 3-step start →</h4>
+        <p>Bonus letter in hand?</p>
+        <ol>
+          <li>Enter the gross bonus and your year-to-date wages from your last pay stub.</li>
+          <li>Add your state's withholding percent if your state taxes bonuses — leave 0% if it does not.</li>
+          <li>Plan spending around the take-home number, not the gross number.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <p class="kicker">About this tool</p>
+<h2>What this year-end bonus calculator does</h2>
+    <p>A year-end bonus calculator explains the gap between the bonus your employer announces and the deposit that reaches your bank. Bonuses are supplemental wages under IRS rules, so employers withhold federal tax at a flat 22% — not at your regular paycheck rate — plus Social Security, Medicare, and state tax. On a $5,000 bonus that withholding is nearly 30% before state tax, which is why the take-home number always surprises people.</p>
+    <p>This calculator applies the flat supplemental method from IRS Publication 15: 22% federal withholding on supplemental wages up to $1 million per employer per year, 37% on the excess, Social Security at 6.2% only on wages under the $184,500 wage base, Medicare at 1.45% on everything, and the 0.9% Additional Medicare tax on wages over $200,000.</p>
+    <h3>A quick example</h3>
+    <p>Run the defaults: a $5,000 bonus with $60,000 of year-to-date wages and no state tax. Federal withholding is $5,000 × 22% = $1,100.00, Social Security is $310.00, Medicare is $72.50, and nothing is owed in Additional Medicare — take-home is $3,517.50, an effective withholding rate of 29.65%. With $180,000 of year-to-date wages, only $4,500 of a $10,000 bonus is under the wage base, so Social Security drops to $279.00 and take-home is $7,376.00. On a $1,200,000 bonus, the $200,000 above $1 million is withheld at 37%, and take-home is $868,161.00.</p>
+    <h3>How to use it</h3>
+    <ol class="steps">
+      <li>Enter the gross bonus from your bonus letter or pay stub.</li>
+      <li>Enter year-to-date wages before the bonus — Social Security stops once wages pass $184,500.</li>
+      <li>Add your state withholding percent if your state taxes bonuses, then read the take-home amount.</li>
+    </ol>
+    <h3>Who it is for</h3>
+    <p>Employees receiving a year-end, holiday, or performance bonus, and anyone comparing a bonus offer against a salary raise.</p>
+    <h3>Honest limitations</h3>
+    <p>Your employer may use the aggregate method instead of the flat 22% method — combining the bonus with a regular paycheck and running it through the normal withholding tables — which can withhold more or less. This calculator also ignores 401(k) contributions taken from the bonus, garnishments, and local taxes. Most importantly, withholding is not your final tax: your actual tax is settled when you file, and a bonus can push you into a higher bracket or trigger a refund.</p>
+    <p class="deeper">Deeper: <a href="paycheck-calculator.html">Paycheck Calculator</a> · <a href="side-hustle-tax-calculator.html">Side Hustle Tax Calculator</a> · <a href="raise-calculator.html">Raise Calculator</a></p>
+  </section>
+
+  <section class="block">
+    <p class="kicker">FAQ</p>
+    <h2>Year-End Bonus Calculator — common questions</h2>
+    <div class="faq-item">
+      <h3>Why is my bonus taxed at 22% instead of my normal rate?</h3>
+      <p>The IRS treats bonuses as supplemental wages. Under Publication 15, Section 7, employers may withhold a flat 22% federal tax on supplemental wages up to $1 million per year, instead of using your W-4 tables. It is a withholding shortcut, not a special bonus tax.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is the 22% withholding my final tax on the bonus?</h3>
+      <p>No. Withholding is a prepayment. Your actual tax on the bonus depends on your total income for the year and your marginal bracket when you file. If your bracket is higher than 22%, you may owe more; if lower, you may get some back as a refund.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Does Social Security tax apply to bonuses?</h3>
+      <p>Yes, at 6.2%, but only on wages up to the annual wage base — $184,500 in 2026. If your year-to-date wages already passed the wage base, no Social Security is withheld from the bonus at all. Medicare at 1.45% applies to the whole bonus regardless.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What happens if my bonus pushes supplemental wages over $1 million?</h3>
+      <p>The portion above $1 million in supplemental wages from one employer in the calendar year is withheld at a mandatory 37%. The first $1 million stays at 22%. The threshold is cumulative for the year, not per bonus.</p>
+    </div>
+  </section>
+
+<section class="block" id="free-tools">
+    <p class="kicker">Free Tools</p>
+    <h2>Related tools</h2>
+    <p>More free calculators that pair well with this one — no signup, works instantly.</p>
+    <div class="tools">
+      <div class="tool-card">
+        <h4><a href="new-year-savings-challenge-calculator.html">52-Week Savings Challenge Calculator</a></h4>
+        <p>The classic $1,378 challenge with any start amount, plus a goal-plan mode for any target.</p>
+        <a href="new-year-savings-challenge-calculator.html">Open full tool →</a>
+      </div>
+      <div class="tool-card">
+        <h4><a href="fee-comparison-calculator.html">Fee Comparison Calculator</a></h4>
+        <p>One sale price, every platform ranked — see who keeps the most on eBay, Etsy, Mercari, Amazon, Fiverr and more.</p>
+        <a href="fee-comparison-calculator.html">Open full tool →</a>
+      </div>
+      <div class="tool-card">
+        <h4><a href="gumroad-fee-calculator.html">Gumroad Fee Calculator</a></h4>
+        <p>Gumroad's 10% + processing on direct sales vs 30% on Discover — your real net per sale and per month.</p>
+        <a href="gumroad-fee-calculator.html">Open full tool →</a>
+      </div>
+      <div class="tool-card">
+        <h4><a href="tiktok-shop-fee-calculator.html">TikTok Shop Fee Calculator</a></h4>
+        <p>TikTok Shop's 6% referral fee by category, the 3% new-seller rate, and your true profit per order.</p>
+        <a href="tiktok-shop-fee-calculator.html">Open full tool →</a>
+      </div>
+    </div>
+    <p><a href="index.html">Browse all free tools →</a></p>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h5>Quick Earn Guide</h5>
+        <ul>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+          <li><a href="index.html">Free Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Guides</h5>
+        <ul>
+          <li><a href="../../index.html#all-calculators">Money Calculators</a></li>
+          <li><a href="../guides/chatgpt.html">Make Money With ChatGPT</a></li>
+          <li><a href="../guides/freelancing.html">Freelancing Quick-Start</a></li>
+          <li><a href="../guides/faceless-blueprint.html">Faceless Social Media Blueprint</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="../../privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="../../terms.html">Terms of Use</a></li>
+          <li><a href="../../disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <p>© 2026 Quick Earn Guide · Written by Sadiq Khan · Not financial advice — content is for educational purposes only. Do your own research. Earnings figures are estimates, not guarantees.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var root=document.documentElement;
+  function store(k,v){ try{ if(v===null){ localStorage.removeItem(k); } else { localStorage.setItem(k,v); } }catch(e){} }
+  function read(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+  var btn=document.getElementById('themeBtn');
+  function syncTheme(){ btn.textContent = root.classList.contains('dark') ? '\u2600\ufe0f Light' : '\uD83C\uDF19 Dark'; }
+  var savedTheme=read('qeg-theme');
+  if(savedTheme==='dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)){ root.classList.add('dark'); }
+  syncTheme();
+  btn.addEventListener('click',function(){
+    var dark=root.classList.toggle('dark');
+    store('qeg-theme',dark?'dark':'light');
+    syncTheme();
+  });
+  var menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){ nav.classList.toggle('open'); });
+  nav.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nav.classList.remove('open'); } });
+})();
+</script>
+<script>
+(function(){
+
+  var fmt=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:2});
+  var fmt0=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:0,maximumFractionDigits:0});
+  function el(id){ return document.getElementById(id); }
+  function num(id){ return parseFloat(el(id).value); }
+  function set(id,text){ el(id).textContent=text; }
+  function dash(ids){ for(var i=0;i<ids.length;i++){ set(ids[i],'\u2014'); } }
+  function live(ids,errorId,compute){
+    var err=el(errorId);
+    function run(){ if(err) err.style.display = compute() ? 'none' : 'block'; }
+    for(var i=0;i<ids.length;i++){ var e=el(ids[i]); if(e) e.addEventListener('input',run); }
+    run();
+  }
+  function on(id,ev,fn){ var e=el(id); if(e) e.addEventListener(ev,fn); }
+
+
+  var YB_IDS = ['yb-bonus','yb-ytd','yb-supp','yb-state','yb-fed','yb-fed37','yb-ss','yb-base','yb-med','yb-addmed','yb-thresh'];
+  var YB_OUT = ['yb-out-take','yb-out-fed','yb-out-ss','yb-out-med','yb-out-addmed','yb-out-state','yb-out-total','yb-out-eff'];
+  live(YB_IDS, 'yb-error', function(){
+    var bonus=num('yb-bonus'), ytd=num('yb-ytd'), supp=num('yb-supp'), state=num('yb-state'),
+        fed=num('yb-fed'), fed37=num('yb-fed37'), ss=num('yb-ss'), base=num('yb-base'),
+        med=num('yb-med'), addmed=num('yb-addmed'), thresh=num('yb-thresh');
+    function bad(v, max){ return isNaN(v) || v < 0 || v > max; }
+    if(bad(bonus,1e12)||bad(ytd,1e12)||bad(supp,1e12)||bad(state,20)||bad(fed,50)||bad(fed37,50)||bad(ss,20)||bad(base,1e9)||bad(med,20)||bad(addmed,20)||bad(thresh,1e9)){ dash(YB_OUT); return false; }
+    var over1m = Math.max(0, supp + bonus - 1000000);
+    var atBase = bonus - over1m;
+    var fedAmt = atBase * fed/100 + over1m * fed37/100;
+    var ssWages = Math.min(bonus, Math.max(0, base - ytd));
+    var ssAmt = ssWages * ss/100;
+    var medAmt = bonus * med/100;
+    var addWages = Math.max(0, ytd + bonus - thresh);
+    var addAmt = Math.min(bonus, addWages) * addmed/100;
+    var stateAmt = bonus * state/100;
+    var total = fedAmt + ssAmt + medAmt + addAmt + stateAmt;
+    set('yb-out-take', fmt.format(bonus - total));
+    set('yb-out-fed', fmt.format(fedAmt));
+    set('yb-out-ss', fmt.format(ssAmt));
+    set('yb-out-med', fmt.format(medAmt));
+    set('yb-out-addmed', fmt.format(addAmt));
+    set('yb-out-state', fmt.format(stateAmt));
+    set('yb-out-total', fmt.format(total));
+    set('yb-out-eff', bonus > 0 ? (total / bonus * 100).toFixed(2) + '%' : '—');
+    return true;
+  });
+
+})();
+</script>
+
+<style>
+.qeg-consent{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bg,#ffffff);color:var(--text,#1a1d1a);border-top:1px solid var(--line,#e3e7e3);box-shadow:0 -4px 18px rgba(0,0,0,.08);padding:14px 20px}
+.qeg-consent[hidden]{display:none}
+.qeg-consent-in{max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.qeg-consent p{margin:0;font-size:14.5px;line-height:1.5;flex:1 1 320px}
+.qeg-consent-btns{display:flex;gap:8px;flex:none}
+.qeg-consent button{font:inherit;font-size:14.5px;font-weight:600;border-radius:7px;padding:9px 18px;cursor:pointer}
+.qeg-consent .qeg-accept{background:var(--accent,#177245);border:1px solid var(--accent,#177245);color:#fff}
+.qeg-consent .qeg-decline{background:transparent;border:1px solid var(--line,#e3e7e3);color:var(--text,#1a1d1a)}
+</style>
+<div class="qeg-consent" id="qegConsent" hidden role="region" aria-label="Cookie consent">
+  <div class="qeg-consent-in">
+    <p>We use Google Analytics cookies to see which guides and tools readers use most. Analytics stays off unless you accept. <a href="../../privacy-policy.html">Privacy Policy</a></p>
+    <div class="qeg-consent-btns">
+      <button type="button" class="qeg-accept" id="qegAccept">Accept</button>
+      <button type="button" class="qeg-decline" id="qegDecline">Decline</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var b = document.getElementById('qegConsent');
+  if(!b){ return; }
+  var choice = null;
+  try{ choice = localStorage.getItem('qeg-consent'); }catch(e){}
+  if(choice === 'accepted' || choice === 'declined'){ return; }
+  b.hidden = false;
+  document.getElementById('qegAccept').addEventListener('click', function(){
+    try{ localStorage.setItem('qeg-consent', 'accepted'); }catch(e){}
+    b.hidden = true;
+    if(window.__qegLoadGA){ window.__qegLoadGA(); }
+  });
+  document.getElementById('qegDecline').addEventListener('click', function(){
+    try{ localStorage.setItem('qeg-consent', 'declined'); }catch(e){}
+    b.hidden = true;
+  });
+})();
+</script>
+</body>
+</html>
