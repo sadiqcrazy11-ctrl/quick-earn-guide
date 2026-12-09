@@ -211,4 +211,3 @@ Status: public. Live at https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/.
 - Foreign Transaction Fee Calculator: assets/tools/foreign-transaction-fee-calculator.html
 - Wholesale & Consignment Price Calculator: assets/tools/wholesale-consignment-calculator.html
 - Handmade Pricing Calculator: assets/tools/handmade-pricing-calculator.html
-- Notary Side Hustle in 2026: $2 Stamps, $75-$200 Loan Signings, and the Honest Math: assets/guides/notary-side-hustle-2026-loan-signing-pay.html
