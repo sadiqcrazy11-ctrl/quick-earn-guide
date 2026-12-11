@@ -218,3 +218,6 @@ Status: public. Live at https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/.
 - [Rover Christmas Pet Sitting 2026: Peak Rates and What You Actually Keep](https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/rover-christmas-pet-sitting-2026-peak-rates-pay.html): Rover Christmas peak rates Dec 24, 2026-Jan 3, 2027, national average pay, the 20% fee and December 10 pilot-city fee, and why the payout lands in January.
 - Loft Insulation Calculator: assets/tools/loft-insulation-calculator.html
 - DIY Kitchen Planner: assets/tools/kitchen-planner-calculator.html
+- Cut List Optimizer - Fewest Sheets Calculator: assets/tools/cut-list-optimizer.html
+- Loft Conversion Planner - Headroom Calculator: assets/tools/loft-conversion-planner.html
+- Tiny House Builder - Size and Cost Calculator: assets/tools/tiny-house-builder.html
