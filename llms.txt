@@ -217,3 +217,4 @@ Status: public. Live at https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/.
 - [Claude Explore Make Money: Can You Sell Claude Apps in December 2026?](https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/claude-explore-make-money-sell-claude-apps-december-2026.html): Claude Explore beta (Dec 9, 2026) has no native payments yet; honest early-mover math for selling setup and customization services instead.
 - [Rover Christmas Pet Sitting 2026: Peak Rates and What You Actually Keep](https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/rover-christmas-pet-sitting-2026-peak-rates-pay.html): Rover Christmas peak rates Dec 24, 2026-Jan 3, 2027, national average pay, the 20% fee and December 10 pilot-city fee, and why the payout lands in January.
 - Loft Insulation Calculator: assets/tools/loft-insulation-calculator.html
+- DIY Kitchen Planner: assets/tools/kitchen-planner-calculator.html
