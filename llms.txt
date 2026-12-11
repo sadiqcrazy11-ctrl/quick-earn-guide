@@ -221,3 +221,4 @@ Status: public. Live at https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/.
 - Cut List Optimizer - Fewest Sheets Calculator: assets/tools/cut-list-optimizer.html
 - Loft Conversion Planner - Headroom Calculator: assets/tools/loft-conversion-planner.html
 - Tiny House Builder - Size and Cost Calculator: assets/tools/tiny-house-builder.html
+- Home & DIY Tools section: assets/tools/home-diy-tools.html
