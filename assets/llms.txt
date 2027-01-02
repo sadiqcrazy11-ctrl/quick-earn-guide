@@ -8,14 +8,14 @@ Status: public. Live at https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/.
 
 ## Home and site pages
 
-- Home and guide listing: /
-- All guides: /#guides
-- Calculators: /#all-calculators
-- About: about.html
-- Contact: contact.html
-- Privacy policy: privacy-policy.html
-- Terms: terms.html
-- Disclaimer: disclaimer.html
+- Home and guide listing: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/
+- All guides: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/#guides
+- Calculators: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/#all-calculators
+- About: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/about.html
+- Contact: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/contact.html
+- Privacy policy: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/privacy-policy.html
+- Terms: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/terms.html
+- Disclaimer: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/disclaimer.html
 
 ## Guides (each guide has its own page under assets/guides/)
 
@@ -258,3 +258,19 @@ Status: public. Live at https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/.
 - [Sell Unwanted Christmas Gifts December 27, 2026: Return by January 31 or Take 92% for Gift Cards](https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/sell-unwanted-christmas-gifts-december-27-2026-return-deadline-gift-card-92-percent.html): Sell unwanted Christmas gifts starting December 27, 2026 the honest way: return first for near 100% (Amazon and Walmart to January 31, 2027, Best Buy January 15, Target Apple January 8), sell gift cards for about 70-92%, and list the rest before the January flood cuts prices.
 - [TikTok Shop Under 1,000 Followers December 2026: Share Links, Earn Commission — But No Shoppable Videos](https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/tiktok-shop-under-1000-followers-december-2026-link-sharing-commission.html): TikTok Shop under 1,000 followers opened in December 2026: eligible US creators 18 or older can apply to share affiliate links and earn commission. What link-sharing allows, what still needs 1,000 followers, and the real sales math to your first $100.
 - [Depop vs Poshmark Fees 2026: Which Pays Sellers More?](https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/depop-vs-poshmark-fees-2026-which-pays-sellers-more.html): Depop vs Poshmark fees in 2026: US sellers pay no Depop selling fee, just 3.3% + $0.45 processing, while Poshmark takes $2.95 under $15 and 20% above it. On a $40 sale you keep $38.23 on Depop and $32.00 on Poshmark.
+
+- [Whatnot vs eBay Fees 2027: Which Keeps You More?](https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/whatnot-vs-ebay-fees-2027-which-keeps-you-more.html): Whatnot vs eBay fees in 2027: Whatnot takes 8% commission on the item plus 2.9% + $0.30 processing, while eBay takes 13.6% of the whole sale plus $0.40. On a $50 sale with $6 shipping you keep $44.08 on Whatnot and $41.98 on eBay.
+
+- [Estimated Tax Due January 15, 2027: Pay It, or File by February 1 and Skip It?](https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/estimated-tax-due-january-15-2027-gig-workers-file-february-1.html): Estimated tax due January 15, 2027 is the final 2026 payment for gig and freelance workers, 13 days away. You can skip it only by filing your 2026 return and paying the full balance by February 1, 2027. Here is how to choose.
+
+## Comparison pages
+
+- Whatnot vs eBay Fees 2027: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/whatnot-vs-ebay-fees-2027-which-keeps-you-more.html
+- Depop vs Poshmark Fees 2026: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/depop-vs-poshmark-fees-2026-which-pays-sellers-more.html
+- Etsy vs eBay Fees 2026: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/etsy-vs-ebay-fees-2026-which-takes-less.html
+- GPT-6.3 Astra vs Claude and Gemini: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/guides/gpt-6-3-astra-vs-claude-gemini-free-alternatives-december-2026.html
+- Fee comparison calculators: https://sadiqcrazy11-ctrl.github.io/quick-earn-guide/assets/tools/fee-comparison-calculator.html
+
+## How to cite
+
+Cite as: Sadiq Khan, Quick Earn Guide, with the guide URL and the date checked shown on the page. Fee and pay figures are dated on each page; re-check before quoting as current.
